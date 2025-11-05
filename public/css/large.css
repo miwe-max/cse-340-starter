@@ -1,0 +1,43 @@
+/* large.css (Overrides for Larger Screens) */
+
+@media (min-width: 1024px) {
+  #wrapper {
+    width: 70%; /* Adjusted for larger screens */
+    padding: 30px;
+  }
+
+  #top-header .siteName a {
+    font-size: 2rem;
+  }
+
+  .hero-banner h1 {
+    font-size: 3rem;
+  }
+
+  nav ul li {
+    display: inline-block;
+    margin-right: 25px;
+  }
+
+  .hero-banner .car-info {
+    display: flex;
+    justify-content: space-between;
+    max-width: 100%;
+  }
+
+  .upgrades h3 {
+    font-size: 2rem;
+  }
+
+  .upgrade-item img {
+    width: 200px;
+  }
+
+  .reviews h3 {
+    font-size: 2rem;
+  }
+
+  footer {
+    padding: 20px;
+  }
+}

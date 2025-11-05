@@ -2,5 +2,171 @@
 *,
 *:before,
 *:after {
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
 }
+
+
+/* General body styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+/* Wrapper for the entire page */
+#wrapper {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header styling */
+#top-header {
+    background-color: #0d7abf;
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
+
+#top-header .siteName a {
+    text-decoration: none;
+    color: white;
+    font-size: 2rem;
+}
+
+#tools a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 5px 10px;
+    background-color: #0d7abf;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+/* Navigation styling */
+nav {
+    background-color: #2d2d2d;
+    color: white;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+/* Hero section styling */
+.hero-banner {
+    background-color: #e8e8e8;
+    padding: 20px;
+    text-align: center;
+}
+
+.hero-banner h1 {
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.hero-banner .car-info {
+    display: inline-block;
+    text-align: left;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hero-banner .car-info img {
+    width: 300px;
+    height: auto;
+}
+
+.hero-banner .btn-own {
+    background-color: #0d7abf;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.hero-banner .btn-own:hover {
+    background-color: #094e76;
+}
+
+/* Upgrades section */
+.upgrades {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.upgrades h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.upgrade-item {
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+}
+
+.upgrade-item img {
+    width: 150px;
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.upgrade-item p {
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+/* Reviews section */
+.reviews {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.reviews h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.review-item {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* Footer styling */
+footer {
+    background-color: #0d7abf;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+

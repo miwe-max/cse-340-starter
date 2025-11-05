@@ -1,0 +1,190 @@
+/******* Base Styles (Mobile First) ***************/
+
+*,
+*:before,
+*:after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+#wrapper {
+  width: 90%; /* Adjusted for mobile */
+  margin: 0 auto;
+  padding: 15px;
+  background-color: white;
+  border: 2px solid #000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#top-header {
+  background-color: #0d7abf;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+#top-header .siteName a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.5rem;
+}
+
+#tools a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 5px 10px;
+  background-color: #0d7abf;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+nav {
+  background-color: #2d2d2d;
+  color: white;
+  padding: 10px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.hero-banner {
+  background-color: #e8e8e8;
+  padding: 15px;
+  text-align: center;
+}
+
+.hero-banner h1 {
+  font-size: 2rem;
+  color: #333;
+}
+
+.hero-banner .car-info {
+  display: inline-block;
+  text-align: left;
+  background-color: white;
+  padding: 10px;
+  border: 1px solid #ccc;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hero-banner .car-info img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+}
+
+.hero-banner .btn-own {
+  background-color: #0d7abf;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.hero-banner .btn-own:hover {
+  background-color: #094e76;
+}
+
+.upgrades {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.upgrades h3 {
+  font-size: 1.8rem;
+}
+
+.upgrade-item {
+  display: inline-block;
+  margin: 10px;
+  text-align: center;
+}
+
+.upgrade-item img {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.reviews {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.reviews h3 {
+  font-size: 1.8rem;
+}
+
+.review-item {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #444;
+}
+
+footer {
+  background-color: #0d7abf;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* Mobile-first media queries */
+@media (min-width: 600px) {
+  /* Tablet and small screen adjustments */
+  #wrapper {
+    width: 80%;
+  }
+
+  .hero-banner h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-banner .btn-own {
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Larger tablet and desktop adjustments */
+  nav ul li {
+    margin-right: 20px;
+  }
+
+  .hero-banner h1 {
+    font-size: 3rem;
+  }
+
+  .hero-banner .car-info {
+    display: flex;
+    justify-content: space-between;
+  }
+}
